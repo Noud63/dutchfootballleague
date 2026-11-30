@@ -9,7 +9,7 @@ import goal3_small from "../images/goal3_small.jpg";
 import goal4 from "../images/goal4.jpg";
 import goal_small from "../images/goal_small.jpg";
 import goal4_small from "../images/goal4_small.jpg";
-import Uitslagen from "./Uitslagen";
+import AlleUitslagenModule from "./AlleUitslagenModule";
 import StandModule from "./StandModule";
 import RecentModule from "./RecentModule";
 import styles from "../styles/Home.module.css";
@@ -85,7 +85,7 @@ const Home = () => {
       </div>
 
       <div className={styles.allmatches}>
-        <Uitslagen />
+        <AlleUitslagenModule />
       </div>
 
       <div className={styles.borderMarker}>
