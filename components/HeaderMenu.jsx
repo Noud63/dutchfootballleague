@@ -8,6 +8,7 @@ const links = [
   { href: "/recent", label: "Recent" },
   { href: "/stand", label: "Stand" },
   { href: "/clubinfo", label: "Clubs" },
+  { href: "/nieuws", label: "Nieuws" },
 ];
 
 const HeaderMenu = () => {

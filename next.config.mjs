@@ -8,7 +8,13 @@ const nextConfig = {
         hostname: "crests.football-data.org",
         port: "",
         pathname: "**",
-      }
+      },
+      {
+        protocol: 'https',
+        hostname: 'webp.vp.cdn.pxr.nl',
+        port: '',
+        pathname: '**'
+      },
     ]
   }
 }
