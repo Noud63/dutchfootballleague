@@ -1,6 +1,6 @@
-import styles from '../styles/HeaderMenu.module.css'
-import Link from 'next/link';
-import { usePathname } from 'next/navigation';
+import styles from "../styles/HeaderMenu.module.css";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 const links = [
   { href: "/", label: "Home", exact: true },
