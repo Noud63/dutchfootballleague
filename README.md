@@ -11,5 +11,7 @@ Api: https://api.football-data.org<br /><br />
 
 <img width="2668" height="1534" alt="eredivisieMacBookBig" src="https://github.com/user-attachments/assets/098fcfc4-d0b7-46a6-891e-13eaed12fe8a" /><br /><br />
 
+<img width="1920" height="1080" alt="eredivisieMobileBig" src="https://github.com/user-attachments/assets/dc3081f9-0fcd-478d-ad51-ca2ed7e05d09" /><br /><br />
+
 
 
